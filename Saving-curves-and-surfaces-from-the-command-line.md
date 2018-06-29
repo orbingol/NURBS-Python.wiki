@@ -11,8 +11,8 @@ In order to test this feature, I used the following software:
 In simple words, I followed this StackOverflow answer: https://stackoverflow.com/a/4935945
 
 * Create `.matplotlib` directory in your home directory
-* Create `matplotlibrc` file in this directory
-* Add `backend: Agg` inside this file
+* Create `matplotlibrc` file in `matplotlib` directory
+* Add `backend: Agg` inside `matplotlibrc` file
 
 or alternatively, you may type the following:
 
