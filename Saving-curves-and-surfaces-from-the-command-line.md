@@ -14,7 +14,9 @@ In simple words, I followed this StackOverflow answer: https://stackoverflow.com
 * Create `matplotlibrc` file in this directory
 * Add `backend: Agg` inside this file
 
-or type the following `cd; mkdir .matplotlib; echo "backend: Agg" >> .matplotlib/matplotlibrc`
+or alternatively, you may type the following:
+
+`cd; mkdir .matplotlib; echo "backend: Agg" >> .matplotlib/matplotlibrc`
 
 ## Script to test
 
@@ -24,4 +26,4 @@ Assuming that you have successfully generated your curve/surface object and the 
 
 `mynurbs.render(filename="file_name_to_save.png", plot=False)`
 
-You can configure the resolution and other settings using `VisConfig` class ([documentation](http://nurbs-python.readthedocs.io/en/latest/module_vis_mpl.html#geomdl.visualization.VisMPL.VisConfig))
+You can configure the resolution and other settings using `VisConfig` class ([documentation](http://nurbs-python.readthedocs.io/en/latest/module_vis_mpl.html#geomdl.visualization.VisMPL.VisConfig)).
