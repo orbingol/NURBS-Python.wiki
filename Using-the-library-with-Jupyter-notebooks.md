@@ -23,9 +23,19 @@ For bleeding edge users, IPython support for Plotly visualization module was add
 You may set the image size using the configuration class:
 
 ```python
-# Assumming that you have already generated an instance of Surface class using the variable name "surf"
-vis_config = VisPlotly.VisConfig(figure_size=[1280, 720])  # configuration module setting the figure size
-vis_component = VisPlotly.VisSurface(vis_config)  # surface visualization module w/ config module
-surf.vis = vis_component  # set surface visualization component
-surf.render()  # plot the surface
+#
+# Assuming that you have already generated an instance of Surface class using the variable name "surf"
+#
+
+# configuration module setting the figure size
+vis_config = VisPlotly.VisConfig(figure_size=[1280, 720])
+
+# surface visualization module w/ config module
+vis_component = VisPlotly.VisSurface(vis_config)
+
+# set surface visualization component
+surf.vis = vis_component
+
+# plot the surface
+surf.render()
 ```
