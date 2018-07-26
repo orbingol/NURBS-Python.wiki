@@ -24,7 +24,8 @@ You may set the image size using the configuration class:
 
 ```python
 #
-# Assuming that you have already generated an instance of Surface class using the variable name "surf"
+# Assuming that you have already generated an instance
+# of Surface class using the variable name "surf"
 #
 
 # configuration module setting the figure size
