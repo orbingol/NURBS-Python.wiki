@@ -1,4 +1,4 @@
-Welcome to NURBS-Python wiki pages! These pages are designed to provide users some hints on using NURBS-Python, which don't perfectly fit to the documentation. Please follow the links below for the NURBS-Python documentation.
+Welcome to NURBS-Python wiki pages! These pages are designed to provide users some hints on using NURBS-Python, which don't perfectly fit to the documentation. Please see the wiki pages on the right menu.
 
 ## Branch Information
 
