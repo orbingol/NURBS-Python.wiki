@@ -14,13 +14,11 @@ The interactive plot will be automatically loaded on your Jupyter notebook after
 
 ## For Plotly
 
-Jupyter support for Plotly visualization module is added with the version v4.1.0. After upgrading to a version v4.1.0+, the Plotly visualization module will automatically detect if it is currently running on a Jupyter notebook and automatically show the interactive plot inside the Jupyter notebook.
-
-For bleeding edge users, IPython support for Plotly visualization module was added with the commit [392f8fc](https://github.com/orbingol/NURBS-Python/commit/392f8fc7e7c1d76d928caf3d4e7f4cb2bc95739d) on the `master` branch.
+Jupyter support for Plotly visualization module is added with the version v4.1.0. The Plotly visualization module will automatically detect if it is currently running on a Jupyter notebook and automatically show the interactive plot inside the Jupyter notebook.
 
 ## Image size is too big/too small
 
-You may set the image size using the configuration class:
+It is possible to change the image size using the configuration class:
 
 ```python
 #
