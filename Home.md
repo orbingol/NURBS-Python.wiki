@@ -1,4 +1,8 @@
+Welcome to NURBS-Python wiki pages! These pages are designed to provide users some hints on using NURBS-Python, which don't perfectly fit to the documentation. Please follow the links below for the NURBS-Python documentation.
+
 ## Branch Information
+
+Below is the list of development branches for all NURBS-Python versions.
 
 * `master`: Development branch for the current (4.x) version
 * `devmaster`: Development branch for the next (5.x) version
@@ -7,11 +11,14 @@
 
 ## Documentation
 
-* NURBS-Python (geomdl) Documentation: http://nurbs-python.readthedocs.io/
-* Example Scripts: https://github.com/orbingol/NURBS-Python_Examples
+* Latest Release: https://nurbs-python.readthedocs.io/en/latest/
+* Latest Development: https://nurbs-python.readthedocs.io/en/devmaster/
+
+## Examples and Usage Scenarios
+
+* https://github.com/orbingol/NURBS-Python_Examples
 
 ## Download
 
 * PyPI via `pip`: https://pypi.org/project/geomdl/
 * Anaconda Cloud via `conda`: https://anaconda.org/orbingol/geomdl
-
