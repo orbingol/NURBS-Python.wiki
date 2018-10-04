@@ -1,5 +1,9 @@
 Welcome to NURBS-Python wiki pages! These pages are designed to provide users some hints on using NURBS-Python, which don't perfectly fit to the documentation. Please see the wiki pages on the right menu.
 
+## Table of Contents
+
+[[_TOC_]]
+
 ## Branch Information
 
 Below is the list of development branches for all NURBS-Python versions.
