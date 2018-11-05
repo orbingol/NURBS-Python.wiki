@@ -22,3 +22,7 @@ Below is the list of development branches for all NURBS-Python versions.
 
 * PyPI via `pip`: https://pypi.org/project/geomdl/
 * Anaconda Cloud via `conda`: https://anaconda.org/orbingol/geomdl
+
+## Extra
+
+* [geomdl-cli](https://github.com/orbingol/geomdl-cli)
