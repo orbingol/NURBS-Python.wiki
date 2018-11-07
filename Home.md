@@ -6,8 +6,6 @@ Below is the list of development branches for all NURBS-Python versions.
 
 * `master`: Development branch for the current (4.x) version
 * `devmaster`: Development branch for the next (5.x) version
-* `3.x`: Development branch for NURBS-Python v3.x series (no longer in development)
-* `2.x`: Development branch for NURBS-Python v2.x series (no longer in development)
 
 ## Documentation
 
@@ -23,6 +21,6 @@ Below is the list of development branches for all NURBS-Python versions.
 * PyPI via `pip`: https://pypi.org/project/geomdl/
 * Anaconda Cloud via `conda`: https://anaconda.org/orbingol/geomdl
 
-## Extra
+## Command Line Application
 
 * [geomdl-cli](https://github.com/orbingol/geomdl-cli)
