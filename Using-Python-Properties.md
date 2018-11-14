@@ -1,6 +1,6 @@
 In object-oriented programming, you can encounter with the concept of [Mutator method](https://en.wikipedia.org/wiki/Mutator_method) where mutator means setter and accessor means getter. Although there is a strong opposition in enabling such methods for several contexts, for a mathematical system bounded with well-defined definitions, such methods prevent users from huge computational errors.
 
-Python programming language comes a function [property()](https://docs.python.org/2/library/functions.html#property) which simplifies creating mutator and accessor methods. This function uses [descriptor protocol](https://docs.python.org/2/howto/descriptor.html) to create these methods. `@property` [decorator](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators) is a [syntactic sugar](https://en.wikipedia.org/wiki/Syntactic_sugar) for the `property()` function.
+Python comes with a function named [property()](https://docs.python.org/2/library/functions.html#property) which simplifies creating mutator and accessor methods. This function uses [descriptor protocol](https://docs.python.org/2/howto/descriptor.html) to create these methods. `@property` [decorator](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators) is a [syntactic sugar](https://en.wikipedia.org/wiki/Syntactic_sugar) for the `property()` function.
 
 NURBS-Python makes use of Python properties to create getter and setter methods. For instance, `degree` is a Curve class property and it should be used as follows:
 
