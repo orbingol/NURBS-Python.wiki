@@ -1,6 +1,6 @@
 In object-oriented programming, you can encounter with the concept of [Mutator method](https://en.wikipedia.org/wiki/Mutator_method) where mutator means setter and accessor means getter. Although there is a strong opposition in using such methods for several contexts, for a well-defined mathematical system, getter and setter methods can prevent users making huge computational errors by enabling controlled access and integrated consistency checking.
 
-Python comes with a function named [property()](https://docs.python.org/2/library/functions.html#property) which simplifies creating mutator and accessor methods. This function uses [descriptor protocol](https://docs.python.org/2/howto/descriptor.html) to create these methods. `@property` [decorator](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators) is a [syntactic sugar](https://en.wikipedia.org/wiki/Syntactic_sugar) for the `property()` function.
+Python comes with a function named [property()](https://docs.python.org/2/library/functions.html#property) which simplifies creating mutator and accessor methods. This function uses [Python descriptor protocol](https://docs.python.org/2/howto/descriptor.html) to create these methods. `@property` [decorator](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators) is a [syntactic sugar](https://en.wikipedia.org/wiki/Syntactic_sugar) for the `property()` function.
 
 NURBS-Python makes use of Python properties to create getter and setter methods. For instance, `degree` is a Curve class property and it should be used as follows:
 
@@ -25,4 +25,4 @@ crv.degree(3)  # raises TypeError: 'int' object is not callable
 my_curve = crv.degree()  # raises TypeError: 'int' object is not callable
 ```
 
-Similarly, other properties (such as control points, knot vectors, delta, etc.) would raise same or different exceptions.
+Similarly, other properties (such as control points, knot vectors, delta, etc.) would raise similar exceptions.
