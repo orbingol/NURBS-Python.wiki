@@ -16,7 +16,6 @@ print(my_curve)  # prints "3"
 
 On the other hand, the following use would raise a `TypeError` exception:
 
-
 ```python
 from geomdl import NURBS
 
@@ -25,4 +24,4 @@ crv.degree(3)  # raises TypeError: 'int' object is not callable
 my_curve = crv.degree()  # raises TypeError: 'int' object is not callable
 ```
 
-Similarly, other properties (such as control points, knot vectors, delta, etc.) would raise similar exceptions.
+A [callable object](https://en.wikipedia.org/wiki/Callable_object) is a function-like object. Python properties are not functions or methods, although they are defined like them.
