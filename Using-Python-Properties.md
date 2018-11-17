@@ -9,8 +9,7 @@ from geomdl import NURBS
 
 crv = NURBS.Curve()  # create a NURBS curve instance
 crv.degree = 3  # sets curve degree to 3
-my_curve_degree = crv.degree  # gets the curve degree and assigns it to my_curve variable
-
+my_curve_degree = crv.degree  # gets the curve degree and assigns it a variable
 print(my_curve_degree)  # prints "3"
 ```
 
