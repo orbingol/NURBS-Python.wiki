@@ -9,9 +9,9 @@ from geomdl import NURBS
 
 crv = NURBS.Curve()  # create a NURBS curve instance
 crv.degree = 3  # sets curve degree to 3
-my_curve = crv.degree  # gets the curve degree and assigns it to my_curve variable
+my_curve_degree = crv.degree  # gets the curve degree and assigns it to my_curve variable
 
-print(my_curve)  # prints "3"
+print(my_curve_degree)  # prints "3"
 ```
 
 On the other hand, the following use would raise a `TypeError` exception:
@@ -21,7 +21,7 @@ from geomdl import NURBS
 
 crv = NURBS.Curve()  # create a NURBS curve instance
 crv.degree(3)  # raises TypeError: 'int' object is not callable
-my_curve = crv.degree()  # raises TypeError: 'int' object is not callable
+my_curve_degree = crv.degree()  # raises TypeError: 'int' object is not callable
 ```
 
 A [callable object](https://en.wikipedia.org/wiki/Callable_object) is a function-like object. Python properties are not functions or methods, although they are defined like them.
