@@ -4,8 +4,9 @@ Welcome to NURBS-Python wiki pages! These pages are designed to provide users so
 
 Below is the list of development branches for all NURBS-Python versions:
 
-* `master`: Development branch for the current (4.x) version
-* `devmaster`: Development branch for the next (5.x) version
+* `master`: Development branch for the stable version
+* `devmaster`: Development branch for the bleeding edge version
+* `4.x`: Development branch for v4.x (bug fixes only)
 * `3.x`: Development branch for v3.x (no longer in development)
 * `2.x`: Development branch for v2.x (no longer in development)
 
