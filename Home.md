@@ -4,11 +4,11 @@ Welcome to NURBS-Python wiki pages! These pages are designed to provide users so
 
 Below is the list of development branches for all NURBS-Python versions:
 
-* `master`: Development branch for the stable version
-* `devmaster`: Development branch for the bleeding edge version
-* `4.x`: Development branch for v4.x (bug fixes only)
-* `3.x`: Development branch for v3.x (no longer in development)
-* `2.x`: Development branch for v2.x (no longer in development)
+* `master`: Development branch for current version of NURBS-Python (v5.x)
+* `devmaster`: Development branch for the next version of NURBS-Python
+* `4.x`: Development branch for NURBS-Python v4.x (bug fixes only)
+* `3.x`: Development branch for NURBS-Python v3.x (no longer in development)
+* `2.x`: Development branch for NURBS-Python v2.x (no longer in development)
 
 ## Documentation
 
@@ -24,6 +24,7 @@ Below is the list of development branches for all NURBS-Python versions:
 * PyPI via `pip`: https://pypi.org/project/geomdl/
 * Anaconda Cloud via `conda`: https://anaconda.org/orbingol/geomdl
 
-## Command Line Application
+## Extra Modules
 
 * [geomdl-cli](https://github.com/orbingol/geomdl-cli)
+* [geomdl-shapes](https://github.com/orbingol/geomdl-shapes)
