@@ -24,7 +24,12 @@ Below is the list of development branches for all NURBS-Python versions:
 * PyPI via `pip`: https://pypi.org/project/geomdl/
 * Anaconda Cloud via `conda`: https://anaconda.org/orbingol/geomdl
 
-## Extra Modules
+## Modules using geomdl
 
 * [geomdl-cli](https://github.com/orbingol/geomdl-cli)
 * [geomdl-shapes](https://github.com/orbingol/geomdl-shapes)
+
+## Geometry Extractors
+
+* [rw3dm](https://github.com/orbingol/rw3dm) for Rhino/OpenNURBS
+* [rwsat](https://github.com/orbingol/rwsat) for 3D ACIS Modeler
